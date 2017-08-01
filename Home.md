@@ -1,14 +1,14 @@
-= Email Service API
+ # Email Service API
 
-== Overview
+ ## Overview
 
-* Domain
- ** xx.xxx.com
-* Protocol
- ** https
-* Version
- ** Current: v1
-* Base URI
+##  Domain
+###  xx.xxx.com
+##  Protocol
+###  https
+##  Version
+ ###  Current: v1
+##  Base URI
 |===
 | ENV | Base URI | Comment 
 | Product |[https://xx.xxx.com/v1/email]| 
